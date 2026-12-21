@@ -1,0 +1,4 @@
+risk_band,total_transactions,fraud_transactions,fraud_loss_gbp,fraud_rate_pct,share_of_total_fraud_pct
+Low (0-39) - ALLOW,465238,15802,1879915.8900000001,3.4,90.87
+Medium (40-69) - FLAG,33973,1537,195353.21,4.52,8.84
+High (70-100) - BLOCK,789,50,10612.07,6.34,0.29
