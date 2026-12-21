@@ -301,9 +301,10 @@ Send proactive alerts for night-time and first-time international transactions. 
 **Option A — Google Colab (Recommended)**
 
 1. Clone this repository.
-2. Open Google Colab and upload the CSV files from the `data/` folder.
-3. Run the DuckDB setup to create tables and load the CSV files.
-4. Execute the analysis queries in order: Overview → Behaviour → Profiling → Risk Score.
+2. Download and unzip `data/fraud_dataset.zip` to get all CSV files.
+3. Open Google Colab and upload the CSV files.
+4. Run the DuckDB setup to create tables and load the CSV files.
+5. Execute the analysis queries in order: Overview → Behaviour → Profiling → Risk Score.
 
 **Option B — PostgreSQL / MySQL**
 
@@ -317,12 +318,8 @@ Send proactive alerts for night-time and first-time international transactions. 
 fraud-detection-sql-analytics/
 ├── README.md
 ├── data/
-│   ├── dim_customers.csv
-│   ├── dim_accounts.csv
-│   ├── dim_merchants.csv
-│   ├── dim_devices.csv
-│   ├── fact_transactions.csv
 │   └── fact_fraud_investigations.csv
+└── data_dictionary.md
 ├── sql/
 │   ├── 00_schema.sql
 │   ├── 01_data_quality_checks.sql
